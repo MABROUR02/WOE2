@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "0.0.11",
+ "versionCode": 12,
+ "versionName": "0.0.12",
  "zipUrl": "https://github.com/MABROUR02/WOE2/archive/refs/heads/main.zip",
- "changelog": "Version 0.0.11 : nettoyage et simplification",
+ "changelog": "Version 0.0.12 : boutons Exit / Activation code et Exit / Save agrandis et centres",
  "mandatory": true
 }
