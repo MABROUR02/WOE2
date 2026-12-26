@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "0.0.12",
+ "versionCode": 13,
+ "versionName": "0.0.13",
  "zipUrl": "https://github.com/MABROUR02/WOE2/archive/refs/heads/main.zip",
- "changelog": "Version 0.0.12 : boutons Exit / Activation code et Exit / Save agrandis et centres",
+ "changelog": "Version 0.0.13 : Python pur (sans .so), compatible tout recepteur",
  "mandatory": true
 }
