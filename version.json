@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "0.0.5",
+ "versionCode": 6,
+ "versionName": "0.0.6",
  "zipUrl": "https://github.com/MABROUR02/WOE2/archive/refs/heads/main.zip",
- "changelog": "Version 0.0.5 : suppression Activate by MAC, port web 6363",
+ "changelog": "Version 0.0.6 : test prompt mise a jour",
  "mandatory": true
 }
