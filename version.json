@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "0.0.9",
+ "versionCode": 10,
+ "versionName": "0.0.10",
  "zipUrl": "https://github.com/MABROUR02/WOE2/archive/refs/heads/main.zip",
- "changelog": "Version 0.0.9 : message veuillez patienter",
+ "changelog": "Version 0.0.10 : declenchement fiable",
  "mandatory": true
 }
