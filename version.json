@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "versionName": "0.0.3",
+ "versionCode": 4,
+ "versionName": "0.0.4",
  "zipUrl": "https://github.com/MABROUR02/WOE2/archive/refs/heads/main.zip",
- "changelog": "Version nettoyée : images et fichiers inutilisés supprimés",
+ "changelog": "Version 0.0.4 : description plugin mise a jour (by Said M.S.)",
  "mandatory": true
 }
