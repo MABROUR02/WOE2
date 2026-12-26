@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "versionName": "0.0.6",
+ "versionCode": 7,
+ "versionName": "0.0.7",
  "zipUrl": "https://github.com/MABROUR02/WOE2/archive/refs/heads/main.zip",
- "changelog": "Version 0.0.6 : test prompt mise a jour",
+ "changelog": "Version 0.0.7 : correction redemarrage",
  "mandatory": true
 }
