@@ -2,6 +2,12 @@
 
 Plugin Enigma2 : Xtream, M3U et Stalker.
 
+## Version compilée
+
+La branche `main` contient seulement la version compilée du plugin :
+les fichiers `.so` (Python, processeur arm 32 bits : VU+ / armv7l), plus les
+fichiers nécessaires : `plugin.py`, `__init__.py`, les images et `version.json`.
+
 ## Mise à jour automatique
 
 À chaque lancement, le plugin lit `version.json` du dépôt en arrière-plan.
@@ -12,6 +18,3 @@ récepteur.
 - `version.json` : dernière version publiée (`versionCode`, `versionName`, `zipUrl`).
 - Les fichiers du plugin sont à la racine du dépôt.
 - Le dépôt doit rester public.
-
-Pour publier une nouvelle version : augmenter `VERSION_CODE` (et `VERSION`)
-dans `core.py`, puis augmenter `versionCode` dans `version.json`.
