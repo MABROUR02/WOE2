@@ -13,6 +13,17 @@ La branche `main` contient seulement la version compilée du plugin :
 Au chargement, `plugin.py` lit l'architecture du récepteur et copie les `.so`
 du bon dossier (`arm/` ou `aarch64/`) dans le dossier du plugin.
 
+## Installation
+
+Télécharger le paquet de la dernière version (fichiers de la release) :
+
+- IPK (OpenATV, OpenPLi, ...) :
+  `opkg install enigma2-plugin-extensions-woe2_0.0.1_all.ipk`
+- DEB (Dreambox OE2.5 / OE2.6) :
+  `dpkg -i enigma2-plugin-extensions-woe2_0.0.1_all.deb`
+
+Puis redémarrer Enigma2 ou le récepteur.
+
 ## Mise à jour automatique
 
 À chaque lancement, le plugin lit `version.json` du dépôt en arrière-plan.
