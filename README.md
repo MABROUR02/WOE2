@@ -5,8 +5,13 @@ Plugin Enigma2 : Xtream, M3U et Stalker.
 ## Version compilée
 
 La branche `main` contient seulement la version compilée du plugin :
-les fichiers `.so` (Python, processeur arm 32 bits : VU+ / armv7l), plus les
-fichiers nécessaires : `plugin.py`, `__init__.py`, les images et `version.json`.
+
+- `arm/` : modules `.so` pour processeur arm 32 bits (VU+ / armv7l).
+- `aarch64/` : modules `.so` pour processeur arm 64 bits (Dreambox / aarch64).
+- fichiers communs : `plugin.py`, `__init__.py`, images et `version.json`.
+
+Au chargement, `plugin.py` lit l'architecture du récepteur et copie les `.so`
+du bon dossier (`arm/` ou `aarch64/`) dans le dossier du plugin.
 
 ## Mise à jour automatique
 

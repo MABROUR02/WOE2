@@ -2,6 +2,6 @@
  "versionCode": 1,
  "versionName": "0.0.1",
  "zipUrl": "https://github.com/MABROUR02/WOE2/archive/refs/heads/main.zip",
- "changelog": "Version 0.0.1 : plugin compile en fichiers .so (version protegee), compatible VU+ armv7l",
+ "changelog": "Version 0.0.1 : plugin compile en fichiers .so (version protegee), compatible VU+ arm 32 bits et Dreambox aarch64",
  "mandatory": true
 }
